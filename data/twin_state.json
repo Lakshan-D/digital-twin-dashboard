@@ -1,0 +1,819 @@
+{
+  "bridge": {
+    "id": "BRI-M6-J12-001",
+    "name": "M6 Junction 12 Overbridge",
+    "type": "Prestressed Concrete Beam",
+    "location": {
+      "lat": 52.612,
+      "lon": -2.081,
+      "description": "Cannock, Staffordshire, UK"
+    },
+    "built": 1987,
+    "last_major_inspection": "2023-04-15",
+    "spans": 3,
+    "total_length_m": 87.5,
+    "width_m": 12.4,
+    "operator": "National Highways",
+    "structure_id": "7/441/0A"
+  },
+  "elements": [
+    {
+      "id": "DECK-01",
+      "name": "Main Deck \u2014 Span 1",
+      "type": "deck",
+      "span": 1,
+      "lat": 52.6118,
+      "lon": -2.0808,
+      "defects": [
+        {
+          "defect_id": "DECK-01-DEF-01",
+          "type": "corrosion",
+          "severity": "medium",
+          "confidence": 0.727,
+          "detected_date": "2026-03-11",
+          "coordinates": {
+            "lat": 52.611745,
+            "lon": -2.080753,
+            "x_m": 59.21,
+            "y_m": 11.06,
+            "z_m": -1.13
+          },
+          "area_cm2": 192.8,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        },
+        {
+          "defect_id": "DECK-01-DEF-02",
+          "type": "exposed_rebar",
+          "severity": "low",
+          "confidence": 0.783,
+          "detected_date": "2026-05-06",
+          "coordinates": {
+            "lat": 52.611812,
+            "lon": -2.080757,
+            "x_m": 61.37,
+            "y_m": 5.2,
+            "z_m": 2.49
+          },
+          "area_cm2": 128.8,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        }
+      ],
+      "defect_count": 2,
+      "condition_score": 89,
+      "condition_label": "Good",
+      "last_inspection": "2026-04-22",
+      "next_inspection": "2027-02-12",
+      "maintenance_due": false
+    },
+    {
+      "id": "DECK-02",
+      "name": "Main Deck \u2014 Span 2",
+      "type": "deck",
+      "span": 2,
+      "lat": 52.612,
+      "lon": -2.0812,
+      "defects": [
+        {
+          "defect_id": "DECK-02-DEF-01",
+          "type": "corrosion",
+          "severity": "low",
+          "confidence": 0.762,
+          "detected_date": "2026-04-16",
+          "coordinates": {
+            "lat": 52.611919,
+            "lon": -2.081281,
+            "x_m": 74.16,
+            "y_m": 7.49,
+            "z_m": 6.07
+          },
+          "area_cm2": 329.7,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "repaired"
+        },
+        {
+          "defect_id": "DECK-02-DEF-02",
+          "type": "crack",
+          "severity": "low",
+          "confidence": 0.969,
+          "detected_date": "2025-12-22",
+          "coordinates": {
+            "lat": 52.611959,
+            "lon": -2.081174,
+            "x_m": 77.48,
+            "y_m": 4.48,
+            "z_m": -0.08
+          },
+          "area_cm2": 36.0,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        },
+        {
+          "defect_id": "DECK-02-DEF-03",
+          "type": "spalling",
+          "severity": "high",
+          "confidence": 0.986,
+          "detected_date": "2026-04-17",
+          "coordinates": {
+            "lat": 52.611976,
+            "lon": -2.081209,
+            "x_m": 72.98,
+            "y_m": 2.02,
+            "z_m": 1.55
+          },
+          "area_cm2": 303.2,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        },
+        {
+          "defect_id": "DECK-02-DEF-04",
+          "type": "spalling",
+          "severity": "medium",
+          "confidence": 0.766,
+          "detected_date": "2026-04-01",
+          "coordinates": {
+            "lat": 52.611992,
+            "lon": -2.081246,
+            "x_m": 80.97,
+            "y_m": 8.53,
+            "z_m": 0.2
+          },
+          "area_cm2": 149.3,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        }
+      ],
+      "defect_count": 4,
+      "condition_score": 68,
+      "condition_label": "Poor",
+      "last_inspection": "2026-04-13",
+      "next_inspection": "2026-07-27",
+      "maintenance_due": true
+    },
+    {
+      "id": "DECK-03",
+      "name": "Main Deck \u2014 Span 3",
+      "type": "deck",
+      "span": 3,
+      "lat": 52.6122,
+      "lon": -2.0816,
+      "defects": [
+        {
+          "defect_id": "DECK-03-DEF-01",
+          "type": "crack",
+          "severity": "high",
+          "confidence": 0.828,
+          "detected_date": "2026-03-19",
+          "coordinates": {
+            "lat": 52.612283,
+            "lon": -2.081587,
+            "x_m": 62.82,
+            "y_m": 2.64,
+            "z_m": 2.99
+          },
+          "area_cm2": 398.7,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "under_review"
+        }
+      ],
+      "defect_count": 1,
+      "condition_score": 82,
+      "condition_label": "Fair",
+      "last_inspection": "2026-04-24",
+      "next_inspection": "2026-11-23",
+      "maintenance_due": false
+    },
+    {
+      "id": "PIER-01",
+      "name": "Pier 1 \u2014 North",
+      "type": "pier",
+      "span": 1,
+      "lat": 52.6119,
+      "lon": -2.081,
+      "defects": [
+        {
+          "defect_id": "PIER-01-DEF-01",
+          "type": "exposed_rebar",
+          "severity": "low",
+          "confidence": 0.921,
+          "detected_date": "2026-03-06",
+          "coordinates": {
+            "lat": 52.611949,
+            "lon": -2.081014,
+            "x_m": 51.06,
+            "y_m": 4.49,
+            "z_m": 7.97
+          },
+          "area_cm2": 66.6,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "under_review"
+        },
+        {
+          "defect_id": "PIER-01-DEF-02",
+          "type": "crack",
+          "severity": "low",
+          "confidence": 0.733,
+          "detected_date": "2026-04-03",
+          "coordinates": {
+            "lat": 52.611925,
+            "lon": -2.080942,
+            "x_m": 36.94,
+            "y_m": 0.79,
+            "z_m": 1.82
+          },
+          "area_cm2": 448.3,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "repaired"
+        },
+        {
+          "defect_id": "PIER-01-DEF-03",
+          "type": "crack",
+          "severity": "low",
+          "confidence": 0.869,
+          "detected_date": "2025-11-19",
+          "coordinates": {
+            "lat": 52.611944,
+            "lon": -2.080964,
+            "x_m": 46.98,
+            "y_m": 3.31,
+            "z_m": 4.41
+          },
+          "area_cm2": 54.6,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "under_review"
+        }
+      ],
+      "defect_count": 3,
+      "condition_score": 91,
+      "condition_label": "Good",
+      "last_inspection": "2026-04-22",
+      "next_inspection": "2027-02-28",
+      "maintenance_due": false
+    },
+    {
+      "id": "PIER-02",
+      "name": "Pier 2 \u2014 South",
+      "type": "pier",
+      "span": 2,
+      "lat": 52.6121,
+      "lon": -2.0814,
+      "defects": [
+        {
+          "defect_id": "PIER-02-DEF-01",
+          "type": "corrosion",
+          "severity": "low",
+          "confidence": 0.915,
+          "detected_date": "2026-01-04",
+          "coordinates": {
+            "lat": 52.612152,
+            "lon": -2.081398,
+            "x_m": 9.31,
+            "y_m": 7.75,
+            "z_m": 6.42
+          },
+          "area_cm2": 230.9,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        },
+        {
+          "defect_id": "PIER-02-DEF-02",
+          "type": "exposed_rebar",
+          "severity": "low",
+          "confidence": 0.926,
+          "detected_date": "2025-12-28",
+          "coordinates": {
+            "lat": 52.612184,
+            "lon": -2.08138,
+            "x_m": 42.75,
+            "y_m": 1.39,
+            "z_m": 1.63
+          },
+          "area_cm2": 443.5,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        },
+        {
+          "defect_id": "PIER-02-DEF-03",
+          "type": "exposed_rebar",
+          "severity": "low",
+          "confidence": 0.785,
+          "detected_date": "2026-04-22",
+          "coordinates": {
+            "lat": 52.612017,
+            "lon": -2.081403,
+            "x_m": 6.06,
+            "y_m": 9.43,
+            "z_m": 5.66
+          },
+          "area_cm2": 62.1,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "under_review"
+        },
+        {
+          "defect_id": "PIER-02-DEF-04",
+          "type": "exposed_rebar",
+          "severity": "critical",
+          "confidence": 0.765,
+          "detected_date": "2025-12-08",
+          "coordinates": {
+            "lat": 52.612085,
+            "lon": -2.081458,
+            "x_m": 47.19,
+            "y_m": 9.05,
+            "z_m": 0.01
+          },
+          "area_cm2": 143.7,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        },
+        {
+          "defect_id": "PIER-02-DEF-05",
+          "type": "crack",
+          "severity": "medium",
+          "confidence": 0.86,
+          "detected_date": "2026-03-10",
+          "coordinates": {
+            "lat": 52.612045,
+            "lon": -2.081432,
+            "x_m": 51.48,
+            "y_m": 2.85,
+            "z_m": 0.2
+          },
+          "area_cm2": 36.6,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        }
+      ],
+      "defect_count": 5,
+      "condition_score": 48,
+      "condition_label": "Serious",
+      "last_inspection": "2026-04-13",
+      "next_inspection": "2026-08-14",
+      "maintenance_due": true
+    },
+    {
+      "id": "ABUT-N",
+      "name": "North Abutment",
+      "type": "abutment",
+      "span": 1,
+      "lat": 52.6117,
+      "lon": -2.0806,
+      "defects": [
+        {
+          "defect_id": "ABUT-N-DEF-01",
+          "type": "crack",
+          "severity": "high",
+          "confidence": 0.952,
+          "detected_date": "2026-01-01",
+          "coordinates": {
+            "lat": 52.611648,
+            "lon": -2.080566,
+            "x_m": 18.75,
+            "y_m": 1.64,
+            "z_m": 7.36
+          },
+          "area_cm2": 259.1,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "under_review"
+        }
+      ],
+      "defect_count": 1,
+      "condition_score": 82,
+      "condition_label": "Fair",
+      "last_inspection": "2026-04-11",
+      "next_inspection": "2027-03-10",
+      "maintenance_due": false
+    },
+    {
+      "id": "ABUT-S",
+      "name": "South Abutment",
+      "type": "abutment",
+      "span": 3,
+      "lat": 52.6123,
+      "lon": -2.0818,
+      "defects": [
+        {
+          "defect_id": "ABUT-S-DEF-01",
+          "type": "crack",
+          "severity": "high",
+          "confidence": 0.771,
+          "detected_date": "2025-11-25",
+          "coordinates": {
+            "lat": 52.612286,
+            "lon": -2.081815,
+            "x_m": 40.86,
+            "y_m": 9.04,
+            "z_m": 4.73
+          },
+          "area_cm2": 443.0,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        },
+        {
+          "defect_id": "ABUT-S-DEF-02",
+          "type": "crack",
+          "severity": "low",
+          "confidence": 0.917,
+          "detected_date": "2026-03-10",
+          "coordinates": {
+            "lat": 52.612238,
+            "lon": -2.081793,
+            "x_m": 12.27,
+            "y_m": 2.28,
+            "z_m": 2.63
+          },
+          "area_cm2": 394.1,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        }
+      ],
+      "defect_count": 2,
+      "condition_score": 79,
+      "condition_label": "Fair",
+      "last_inspection": "2026-03-17",
+      "next_inspection": "2027-04-18",
+      "maintenance_due": false
+    },
+    {
+      "id": "BEAM-01",
+      "name": "Beam 1 \u2014 Span 1",
+      "type": "beam",
+      "span": 1,
+      "lat": 52.6118,
+      "lon": -2.0809,
+      "defects": [
+        {
+          "defect_id": "BEAM-01-DEF-01",
+          "type": "exposed_rebar",
+          "severity": "low",
+          "confidence": 0.896,
+          "detected_date": "2026-05-09",
+          "coordinates": {
+            "lat": 52.611894,
+            "lon": -2.080815,
+            "x_m": 74.26,
+            "y_m": 2.06,
+            "z_m": 2.86
+          },
+          "area_cm2": 100.1,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "under_review"
+        },
+        {
+          "defect_id": "BEAM-01-DEF-02",
+          "type": "crack",
+          "severity": "high",
+          "confidence": 0.764,
+          "detected_date": "2026-02-02",
+          "coordinates": {
+            "lat": 52.611753,
+            "lon": -2.080843,
+            "x_m": 39.81,
+            "y_m": 5.25,
+            "z_m": 7.57
+          },
+          "area_cm2": 448.0,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "repaired"
+        }
+      ],
+      "defect_count": 2,
+      "condition_score": 79,
+      "condition_label": "Fair",
+      "last_inspection": "2026-02-17",
+      "next_inspection": "2027-03-17",
+      "maintenance_due": false
+    },
+    {
+      "id": "BEAM-02",
+      "name": "Beam 2 \u2014 Span 2",
+      "type": "beam",
+      "span": 2,
+      "lat": 52.612,
+      "lon": -2.0813,
+      "defects": [
+        {
+          "defect_id": "BEAM-02-DEF-01",
+          "type": "crack",
+          "severity": "low",
+          "confidence": 0.8,
+          "detected_date": "2025-12-15",
+          "coordinates": {
+            "lat": 52.612047,
+            "lon": -2.081388,
+            "x_m": 27.44,
+            "y_m": 0.62,
+            "z_m": 2.77
+          },
+          "area_cm2": 414.1,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "repaired"
+        },
+        {
+          "defect_id": "BEAM-02-DEF-02",
+          "type": "crack",
+          "severity": "low",
+          "confidence": 0.979,
+          "detected_date": "2026-03-26",
+          "coordinates": {
+            "lat": 52.611914,
+            "lon": -2.081386,
+            "x_m": 75.41,
+            "y_m": 5.01,
+            "z_m": 7.42
+          },
+          "area_cm2": 258.5,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "repaired"
+        },
+        {
+          "defect_id": "BEAM-02-DEF-03",
+          "type": "efflorescence",
+          "severity": "medium",
+          "confidence": 0.887,
+          "detected_date": "2025-11-25",
+          "coordinates": {
+            "lat": 52.612017,
+            "lon": -2.081295,
+            "x_m": 81.79,
+            "y_m": 2.53,
+            "z_m": 5.16
+          },
+          "area_cm2": 111.2,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "under_review"
+        }
+      ],
+      "defect_count": 3,
+      "condition_score": 86,
+      "condition_label": "Good",
+      "last_inspection": "2026-04-26",
+      "next_inspection": "2026-12-11",
+      "maintenance_due": false
+    },
+    {
+      "id": "BEAM-03",
+      "name": "Beam 3 \u2014 Span 3",
+      "type": "beam",
+      "span": 3,
+      "lat": 52.6122,
+      "lon": -2.0817,
+      "defects": [
+        {
+          "defect_id": "BEAM-03-DEF-01",
+          "type": "crack",
+          "severity": "medium",
+          "confidence": 0.971,
+          "detected_date": "2026-05-10",
+          "coordinates": {
+            "lat": 52.612192,
+            "lon": -2.0816,
+            "x_m": 87.16,
+            "y_m": 0.91,
+            "z_m": 0.13
+          },
+          "area_cm2": 123.0,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        }
+      ],
+      "defect_count": 1,
+      "condition_score": 92,
+      "condition_label": "Good",
+      "last_inspection": "2026-05-04",
+      "next_inspection": "2026-11-13",
+      "maintenance_due": false
+    },
+    {
+      "id": "JNTS-01",
+      "name": "Expansion Joint 1",
+      "type": "joint",
+      "span": 1,
+      "lat": 52.6119,
+      "lon": -2.0811,
+      "defects": [
+        {
+          "defect_id": "JNTS-01-DEF-01",
+          "type": "exposed_rebar",
+          "severity": "low",
+          "confidence": 0.763,
+          "detected_date": "2025-11-13",
+          "coordinates": {
+            "lat": 52.611861,
+            "lon": -2.081003,
+            "x_m": 70.62,
+            "y_m": 6.56,
+            "z_m": 4.68
+          },
+          "area_cm2": 251.8,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        },
+        {
+          "defect_id": "JNTS-01-DEF-02",
+          "type": "crack",
+          "severity": "critical",
+          "confidence": 0.756,
+          "detected_date": "2026-04-15",
+          "coordinates": {
+            "lat": 52.611948,
+            "lon": -2.081169,
+            "x_m": 24.65,
+            "y_m": 2.61,
+            "z_m": 1.43
+          },
+          "area_cm2": 310.9,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        },
+        {
+          "defect_id": "JNTS-01-DEF-03",
+          "type": "crack",
+          "severity": "medium",
+          "confidence": 0.788,
+          "detected_date": "2026-04-19",
+          "coordinates": {
+            "lat": 52.611927,
+            "lon": -2.081034,
+            "x_m": 3.86,
+            "y_m": 4.14,
+            "z_m": -0.69
+          },
+          "area_cm2": 441.0,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "open"
+        },
+        {
+          "defect_id": "JNTS-01-DEF-04",
+          "type": "efflorescence",
+          "severity": "medium",
+          "confidence": 0.869,
+          "detected_date": "2025-12-20",
+          "coordinates": {
+            "lat": 52.611802,
+            "lon": -2.081185,
+            "x_m": 77.27,
+            "y_m": 11.21,
+            "z_m": 3.46
+          },
+          "area_cm2": 376.4,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "repaired"
+        }
+      ],
+      "defect_count": 4,
+      "condition_score": 46,
+      "condition_label": "Serious",
+      "last_inspection": "2026-03-03",
+      "next_inspection": "2026-09-24",
+      "maintenance_due": true
+    },
+    {
+      "id": "JNTS-02",
+      "name": "Expansion Joint 2",
+      "type": "joint",
+      "span": 2,
+      "lat": 52.6121,
+      "lon": -2.0815,
+      "defects": [
+        {
+          "defect_id": "JNTS-02-DEF-01",
+          "type": "corrosion",
+          "severity": "medium",
+          "confidence": 0.731,
+          "detected_date": "2026-05-02",
+          "coordinates": {
+            "lat": 52.61218,
+            "lon": -2.081558,
+            "x_m": 21.83,
+            "y_m": 1.27,
+            "z_m": 5.8
+          },
+          "area_cm2": 398.4,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "under_review"
+        },
+        {
+          "defect_id": "JNTS-02-DEF-02",
+          "type": "spalling",
+          "severity": "critical",
+          "confidence": 0.922,
+          "detected_date": "2026-04-01",
+          "coordinates": {
+            "lat": 52.612195,
+            "lon": -2.081438,
+            "x_m": 77.12,
+            "y_m": 0.31,
+            "z_m": 5.37
+          },
+          "area_cm2": 152.8,
+          "source": "UAV-YOLOv8-Inspection",
+          "status": "under_review"
+        }
+      ],
+      "defect_count": 2,
+      "condition_score": 57,
+      "condition_label": "Poor",
+      "last_inspection": "2026-02-16",
+      "next_inspection": "2026-11-15",
+      "maintenance_due": true
+    }
+  ],
+  "inspections": [
+    {
+      "inspection_id": "INS-2023-02",
+      "date": "2026-01-03",
+      "method": "UAV-Multispectral",
+      "operator": "BCU Research Team",
+      "defects_found": 5,
+      "overall_score": 67,
+      "report_ref": "RPT-2023-936"
+    },
+    {
+      "inspection_id": "INS-2023-01",
+      "date": "2025-08-12",
+      "method": "UAV-Visual",
+      "operator": "BCU Research Team",
+      "defects_found": 3,
+      "overall_score": 79,
+      "report_ref": "RPT-2023-993"
+    },
+    {
+      "inspection_id": "INS-2024-04",
+      "date": "2025-08-03",
+      "method": "UAV-Visual",
+      "operator": "BCU Research Team",
+      "defects_found": 8,
+      "overall_score": 76,
+      "report_ref": "RPT-2024-385"
+    },
+    {
+      "inspection_id": "INS-2025-05",
+      "date": "2025-04-12",
+      "method": "Ground-Visual",
+      "operator": "BCU Research Team",
+      "defects_found": 7,
+      "overall_score": 87,
+      "report_ref": "RPT-2025-509"
+    },
+    {
+      "inspection_id": "INS-2025-06",
+      "date": "2024-08-31",
+      "method": "UAV-LiDAR",
+      "operator": "BCU Research Team",
+      "defects_found": 3,
+      "overall_score": 71,
+      "report_ref": "RPT-2025-282"
+    },
+    {
+      "inspection_id": "INS-2024-03",
+      "date": "2024-07-30",
+      "method": "Ground-Visual",
+      "operator": "BCU Research Team",
+      "defects_found": 6,
+      "overall_score": 69,
+      "report_ref": "RPT-2024-328"
+    }
+  ],
+  "alerts": [
+    {
+      "alert_id": "ALT-PIER-02",
+      "element": "Pier 2 \u2014 South",
+      "type": "Condition Threshold Breach",
+      "severity": "HIGH",
+      "message": "Condition score 48 below acceptable threshold (60). Immediate inspection recommended.",
+      "raised": "2026-05-12",
+      "status": "open"
+    },
+    {
+      "alert_id": "ALT-JNTS-01",
+      "element": "Expansion Joint 1",
+      "type": "Condition Threshold Breach",
+      "severity": "HIGH",
+      "message": "Condition score 46 below acceptable threshold (60). Immediate inspection recommended.",
+      "raised": "2026-05-12",
+      "status": "open"
+    },
+    {
+      "alert_id": "ALT-JNTS-02",
+      "element": "Expansion Joint 2",
+      "type": "Condition Threshold Breach",
+      "severity": "HIGH",
+      "message": "Condition score 57 below acceptable threshold (60). Immediate inspection recommended.",
+      "raised": "2026-05-12",
+      "status": "open"
+    }
+  ],
+  "summary": {
+    "total_elements": 12,
+    "total_defects": 30,
+    "critical_defects": 3,
+    "high_defects": 5,
+    "open_defects": 15,
+    "elements_maintenance_due": 4,
+    "overall_score": 74.9,
+    "last_updated": "2026-05-12T19:46:03.076244",
+    "active_alerts": 3
+  }
+}
